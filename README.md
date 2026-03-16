@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm MD Monsuruzzaman (Monsur) 👋
 
-<!--
-**MonsuruzzamanSE/monsuruzzamanse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Cyber Security & Digital Forensics Student – London  
+🔐 Passionate about Cyber Security, Ethical Hacking, and Digital Investigation  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛡️ Cyber Security Skills
+- Cyber Security
+- Ethical Hacking
+- Network Security
+- Digital Forensics
+- Vulnerability Assessment
+
+---
+
+## 🧰 Tools & Technologies
+- Kali Linux
+- Linux
+- Docker
+- Nmap
+- Wireshark
+
+---
+
+## 🚀 Current Learning
+- Penetration Testing
+- Cloud Security
+- Security Monitoring
+
+---
+
+## 📂 Projects
+Coming Soon – Cyber Security Labs & Security Research Projects
+
+---
+
+## 📫 Contact Me
+Email: monsuruzzamanse@gmail.com  
+LinkedIn: https://linkedin.com/in/md-monsuruzzaman
